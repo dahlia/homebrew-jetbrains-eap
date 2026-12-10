@@ -1,9 +1,9 @@
 cask "phpstorm-eap" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.42"
-  sha256 arm:   "7d85a9e1c9f7c9c60a8598254d5cafdb97186c2ec5436a1ae9e4478c4306f572",
-         intel: "b82d91dcf0e62187e0b7bd5c9338afc6eae6cb8a7a09205fb1128a6719566978"
+  version "2026.3.2,263.9005.32"
+  sha256 arm:   "d6a86805e5df593d1843db7251aa4c47c4fbb311432d4e1ac7b0a84378d7decc",
+         intel: "b0d6829fe1c7b34cb42d3d50707f76587e06f4d2f273156dbd16fd56b293b1bc"
 
   url "https://download.jetbrains.com/webide/PhpStorm-#{version.csv.second}#{arch}.dmg"
   name "JetBrains PhpStorm EAP"
