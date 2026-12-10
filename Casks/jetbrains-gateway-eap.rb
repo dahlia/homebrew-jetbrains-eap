@@ -1,9 +1,9 @@
 cask "jetbrains-gateway-eap" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.13"
-  sha256 arm:   "ae59deb1d0a2e6371e0b8e96c0db2f359f05691d7c09339b6e355a4d9380c6e5",
-         intel: "aa6e263f254215d9192f62cb6296f4f6aff0c9790a6d3097c57c08559de7e4db"
+  version "2026.3.2,263.9005.21"
+  sha256 arm:   "0b0c07228625d7e2e52ab9cc47af137a2594cf3aa49cc3c497614416b0740e52",
+         intel: "5ea3ae0253553322ecd8c2b7294492798b4bf98af0b08664bffc544d1680b570"
 
   url "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-#{version.csv.second}#{arch}.dmg"
   name "JetBrains Gateway EAP"
