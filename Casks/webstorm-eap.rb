@@ -1,9 +1,9 @@
 cask "webstorm-eap" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.23"
-  sha256 arm:   "438d9c8ce8911532ab391f794c57a75548d1ca1f291e5353395d822c03d63d44",
-         intel: "fa82e3df27e440995c4d4bec694ac1bcf25f166f3c575f4f0c95c01e98eb1e5c"
+  version "2026.3.2,263.9005.33"
+  sha256 arm:   "8c61ca737d05ab6c5a6eae6763c78d2699e6e4d1c24cd1ae222de5ccddf16fd8",
+         intel: "9ec5b29a7ef64f651f8a023ed06dc9f275b488b76e3d93bde32163850d47803d"
 
   url "https://download.jetbrains.com/webstorm/WebStorm-#{version.csv.second}#{arch}.dmg"
   name "WebStorm EAP"
